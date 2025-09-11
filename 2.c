@@ -5,3 +5,17 @@ longer available.
 */
 
 #include <stdio.h>
+#include <stdbool.h>
+
+int main(){
+    int bookList[100], bookID;
+    
+
+    while (true)
+    {
+
+        /* code */
+    }
+    
+    
+}
